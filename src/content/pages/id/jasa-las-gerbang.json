@@ -1,0 +1,130 @@
+{
+  "translationKey": "service-gate",
+  "slug": "jasa-las-gerbang",
+  "template": "service",
+  "seo": {
+    "title": "Jasa Las Gerbang & Pintu Pagar Rumah | jurulas.id",
+    "description": "Jasa pembuatan gerbang dan pintu pagar besi: sliding, swing, lipat, minimalis, dan laser cutting. Ukur lokasi dan penawaran tertulis di Jabodetabek."
+  },
+  "hero": {
+    "title": "Jasa Las Gerbang & Pintu Pagar",
+    "body": "Gerbang adalah wajah rumah dan pintu masuk utama. Kami buatkan gerbang yang kokoh, rapi, dan sesuai lebar lahan Anda, dari model minimalis sampai laser cutting.",
+    "image": "layanan/gerbang.jpg",
+    "imageAlt": "Gerbang & Pintu Pagar hasil pekerjaan las",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      },
+      {
+        "label": "Semua layanan",
+        "href": "services",
+        "variant": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "service-cards",
+      "eyebrow": "Pilihan",
+      "title": "Pilihan gerbang & pintu pagar",
+      "items": [
+        {
+          "title": "Gerbang sliding",
+          "text": "Digeser di atas rel. Hemat ruang, cocok untuk carport yang sempit.",
+          "links": []
+        },
+        {
+          "title": "Gerbang swing",
+          "text": "Dibuka ke dalam dengan engsel. Pilihan klasik untuk halaman yang cukup luas.",
+          "links": []
+        },
+        {
+          "title": "Gerbang lipat",
+          "text": "Daun pintu terlipat saat dibuka, cocok untuk bukaan lebar.",
+          "links": []
+        },
+        {
+          "title": "Panel laser cutting",
+          "text": "Plat bermotif yang dipotong laser untuk tampilan modern dan privasi lebih.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "eyebrow": "Cara pesan",
+      "title": "Dari foto sampai terpasang",
+      "tone": "brand",
+      "imageSide": "right",
+      "image": "home/bengkel-las.jpg",
+      "imageAlt": "Ilustrasi pengerjaan las di bengkel jurulas.id",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Kirim foto & ukuran",
+          "text": "Chat WhatsApp dengan foto lokasi dan perkiraan ukuran. Punya contoh model yang disukai? Kirim juga."
+        },
+        {
+          "title": "Ukur & penawaran tertulis",
+          "text": "Tim datang mengukur, lalu Anda menerima gambar model dan rincian biaya tertulis."
+        },
+        {
+          "title": "Produksi di bengkel",
+          "text": "Setelah Anda setuju, rangka dikerjakan di bengkel agar hasil las rapi dan pemasangan di rumah lebih singkat."
+        },
+        {
+          "title": "Pasang & serah terima",
+          "text": "Pemasangan di lokasi, dicek bersama Anda, lalu serah terima."
+        }
+      ],
+      "cta": {
+        "label": "Mulai konsultasi",
+        "href": "contact"
+      }
+    },
+    {
+      "type": "table",
+      "eyebrow": "Biaya",
+      "title": "Yang menentukan biaya pekerjaan las",
+      "intro": "Setiap rumah berbeda, jadi harga dihitung dari kondisi nyata di lokasi. Ini faktor utamanya:",
+      "columns": ["Faktor", "Penjelasan"],
+      "rows": [
+        ["Ukuran", "Luas (m²) untuk gerbang, kanopi, dan teralis; panjang (meter lari) untuk pagar dan railing."],
+        ["Jenis bahan", "Besi hollow hitam, hollow galvanis, stainless, atau plat. Ketebalan bahan juga berpengaruh."],
+        ["Model", "Model minimalis lebih sederhana; ornamen, laser cutting, atau sistem sliding menambah pekerjaan."],
+        ["Finishing", "Cat dasar anti karat plus cat akhir, atau bahan yang sudah tahan karat seperti galvanis dan stainless."],
+        ["Lokasi & akses", "Jarak, ketinggian pemasangan, dan akses kendaraan ke lokasi."]
+      ],
+      "note": "Harga pasti diberikan secara tertulis setelah ukur lokasi, sebelum pekerjaan dimulai."
+    },
+    {
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan seputar gerbang & pintu pagar",
+      "items": [
+        {
+          "q": "Lebih baik gerbang sliding atau swing?",
+          "a": "Sliding hemat ruang karena tidak butuh area buka-tutup, sedangkan swing lebih sederhana dan cocok bila halaman cukup luas. Kami sarankan setelah melihat lokasi."
+        },
+        {
+          "q": "Apakah gerbang bisa dipasang motor otomatis?",
+          "a": "Bisa disiapkan sejak awal, terutama untuk gerbang sliding. Sampaikan saat konsultasi agar rangka dan relnya disesuaikan."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Kirim foto lokasi, kami bantu hitung",
+      "text": "Foto bagian rumah yang mau dikerjakan dan perkiraan ukurannya sudah cukup untuk memulai. Kami bantu pilih model dan bahan yang pas dengan budget.",
+      "button": {
+        "label": "Chat WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "slugVerified": true,
+  "contentStatus": "draft"
+}

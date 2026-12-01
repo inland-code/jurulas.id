@@ -1,0 +1,67 @@
+{
+  "translationKey": "gallery",
+  "slug": "galeri",
+  "template": "gallery",
+  "seo": {
+    "title": "Galeri Hasil Kerja Las: Gerbang, Kanopi, Pagar | jurulas.id",
+    "description": "Galeri hasil pekerjaan las jurulas.id: gerbang, kanopi, pagar, railing, teralis, dan tangga besi untuk rumah di Jabodetabek.",
+    "noindex": true
+  },
+  "hero": {
+    "title": "Galeri Hasil Kerja",
+    "body": "Foto proyek jurulas.id akan ditampilkan di sini. Sementara itu, minta contoh model lewat WhatsApp.",
+    "image": "layanan/kanopi.jpg",
+    "imageAlt": "Kanopi rumah",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "gallery",
+      "groups": [
+        {
+          "title": "Hasil kerja",
+          "images": [
+            {
+              "image": "layanan/gerbang.jpg",
+              "alt": "Gerbang & Pintu Pagar (foto proyek segera diganti)",
+              "caption": "Gerbang & Pintu Pagar"
+            },
+            {
+              "image": "layanan/kanopi.jpg",
+              "alt": "Kanopi (foto proyek segera diganti)",
+              "caption": "Kanopi"
+            },
+            {
+              "image": "layanan/pagar-railing.jpg",
+              "alt": "Pagar & Railing (foto proyek segera diganti)",
+              "caption": "Pagar & Railing"
+            },
+            {
+              "image": "layanan/teralis.jpg",
+              "alt": "Teralis Jendela (foto proyek segera diganti)",
+              "caption": "Teralis Jendela"
+            },
+            {
+              "image": "layanan/tangga-besi.jpg",
+              "alt": "Tangga Besi (foto proyek segera diganti)",
+              "caption": "Tangga Besi"
+            },
+            {
+              "image": "layanan/las-panggilan.jpg",
+              "alt": "Las Panggilan & Perbaikan (foto proyek segera diganti)",
+              "caption": "Las Panggilan & Perbaikan"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "slugVerified": true,
+  "contentStatus": "draft"
+}

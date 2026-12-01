@@ -1,0 +1,121 @@
+{
+  "translationKey": "service-repair",
+  "slug": "jasa-las-panggilan",
+  "template": "service",
+  "seo": {
+    "title": "Jasa Las Panggilan & Perbaikan Besi | jurulas.id",
+    "description": "Jasa las panggilan untuk perbaikan gerbang macet, engsel lepas, rel rusak, dan rangka besi keropos di rumah. Kirim foto kerusakan via WhatsApp."
+  },
+  "hero": {
+    "title": "Jasa Las Panggilan & Perbaikan",
+    "body": "Tidak semua pekerjaan las harus besar. Kami juga menangani perbaikan seperti gerbang macet, engsel lepas, dan rangka yang mulai keropos.",
+    "image": "layanan/las-panggilan.jpg",
+    "imageAlt": "Las Panggilan & Perbaikan hasil pekerjaan las",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      },
+      {
+        "label": "Semua layanan",
+        "href": "services",
+        "variant": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "service-cards",
+      "eyebrow": "Pilihan",
+      "title": "Pilihan las panggilan & perbaikan",
+      "items": [
+        {
+          "title": "Gerbang macet atau seret",
+          "text": "Perbaikan roda, rel, dan engsel gerbang.",
+          "links": []
+        },
+        {
+          "title": "Engsel & kunci lepas",
+          "text": "Pengelasan ulang engsel, gembok, dan dudukan kunci.",
+          "links": []
+        },
+        {
+          "title": "Rangka keropos",
+          "text": "Penggantian bagian besi yang berkarat parah lalu dicat ulang.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "eyebrow": "Cara pesan",
+      "title": "Dari foto sampai terpasang",
+      "tone": "brand",
+      "imageSide": "right",
+      "image": "layanan/las-panggilan.jpg",
+      "imageAlt": "Las Panggilan & Perbaikan oleh juru las",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Kirim foto & ukuran",
+          "text": "Chat WhatsApp dengan foto lokasi dan perkiraan ukuran. Punya contoh model yang disukai? Kirim juga."
+        },
+        {
+          "title": "Ukur & penawaran tertulis",
+          "text": "Tim datang mengukur, lalu Anda menerima gambar model dan rincian biaya tertulis."
+        },
+        {
+          "title": "Produksi di bengkel",
+          "text": "Setelah Anda setuju, rangka dikerjakan di bengkel agar hasil las rapi dan pemasangan di rumah lebih singkat."
+        },
+        {
+          "title": "Pasang & serah terima",
+          "text": "Pemasangan di lokasi, dicek bersama Anda, lalu serah terima."
+        }
+      ],
+      "cta": {
+        "label": "Mulai konsultasi",
+        "href": "contact"
+      }
+    },
+    {
+      "type": "table",
+      "eyebrow": "Biaya",
+      "title": "Yang menentukan biaya pekerjaan las",
+      "intro": "Setiap rumah berbeda, jadi harga dihitung dari kondisi nyata di lokasi. Ini faktor utamanya:",
+      "columns": ["Faktor", "Penjelasan"],
+      "rows": [
+        ["Ukuran", "Luas (m²) untuk gerbang, kanopi, dan teralis; panjang (meter lari) untuk pagar dan railing."],
+        ["Jenis bahan", "Besi hollow hitam, hollow galvanis, stainless, atau plat. Ketebalan bahan juga berpengaruh."],
+        ["Model", "Model minimalis lebih sederhana; ornamen, laser cutting, atau sistem sliding menambah pekerjaan."],
+        ["Finishing", "Cat dasar anti karat plus cat akhir, atau bahan yang sudah tahan karat seperti galvanis dan stainless."],
+        ["Lokasi & akses", "Jarak, ketinggian pemasangan, dan akses kendaraan ke lokasi."]
+      ],
+      "note": "Harga pasti diberikan secara tertulis setelah ukur lokasi, sebelum pekerjaan dimulai."
+    },
+    {
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan seputar las panggilan & perbaikan",
+      "items": [
+        {
+          "q": "Bagaimana cara tahu perbaikan bisa dilakukan?",
+          "a": "Kirim foto atau video kerusakan lewat WhatsApp. Kami beri gambaran apakah cukup diperbaiki atau lebih baik diganti."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Kirim foto lokasi, kami bantu hitung",
+      "text": "Foto bagian rumah yang mau dikerjakan dan perkiraan ukurannya sudah cukup untuk memulai. Kami bantu pilih model dan bahan yang pas dengan budget.",
+      "button": {
+        "label": "Chat WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "slugVerified": true,
+  "contentStatus": "draft"
+}

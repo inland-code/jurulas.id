@@ -1,0 +1,25 @@
+{
+  "translationKey": "articles",
+  "slug": "artikel",
+  "template": "articles",
+  "seo": {
+    "title": "Artikel Seputar Gerbang, Kanopi & Pagar Besi | jurulas.id",
+    "description": "Tips dan panduan seputar gerbang, kanopi, pagar besi, teralis, dan perawatan besi rumah dari tim jurulas.id."
+  },
+  "hero": {
+    "title": "Artikel jurulas.id",
+    "body": "Tips memilih model, bahan, dan cara merawat gerbang, kanopi, serta pagar besi di rumah.",
+    "image": "layanan/pagar-railing.jpg",
+    "imageAlt": "Pagar besi rumah",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      }
+    ]
+  },
+  "slugVerified": true,
+  "contentStatus": "draft",
+  "sections": []
+}

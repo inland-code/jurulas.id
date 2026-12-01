@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7.5 6 49 52" role="img" aria-label="jurulas.id">
+<g transform="translate(0.00 0.00) scale(1.0000)">
+<circle cx="11" cy="32" r="3.5" fill="#8A949E"/><circle cx="53" cy="32" r="3.5" fill="#8A949E"/>
+<path d="M13 30C13 14 22 6 32 6C42 6 51 14 51 30V46C51 54 45 58 39 58H25C19 58 13 54 13 46Z" fill="#FFFFFF"/>
+<rect x="19" y="25" width="26" height="12" rx="2.5" fill="#F5A400"/>
+<path d="M23 34L28 28" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</g></svg>

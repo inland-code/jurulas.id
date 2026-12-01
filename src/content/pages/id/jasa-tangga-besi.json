@@ -1,0 +1,121 @@
+{
+  "translationKey": "service-stairs",
+  "slug": "jasa-tangga-besi",
+  "template": "service",
+  "seo": {
+    "title": "Jasa Tangga Besi Rumah & Ruko | jurulas.id",
+    "description": "Jasa pembuatan tangga besi lurus, bentuk L, dan putar lengkap dengan railing untuk rumah dan ruko. Ukur lokasi dan penawaran tertulis."
+  },
+  "hero": {
+    "title": "Jasa Tangga Besi",
+    "body": "Tangga besi hemat ruang dan cepat dipasang. Kami buatkan sesuai tinggi lantai dan ruang yang tersedia, lengkap dengan railing yang aman.",
+    "image": "layanan/tangga-besi.jpg",
+    "imageAlt": "Tangga Besi hasil pekerjaan las",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      },
+      {
+        "label": "Semua layanan",
+        "href": "services",
+        "variant": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "service-cards",
+      "eyebrow": "Pilihan",
+      "title": "Pilihan tangga besi",
+      "items": [
+        {
+          "title": "Tangga lurus",
+          "text": "Paling sederhana dan mudah dilalui.",
+          "links": []
+        },
+        {
+          "title": "Tangga bentuk L",
+          "text": "Berbelok di bordes, cocok untuk ruang di sudut.",
+          "links": []
+        },
+        {
+          "title": "Tangga putar",
+          "text": "Paling hemat ruang untuk akses ke dak atau lantai atas.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "eyebrow": "Cara pesan",
+      "title": "Dari foto sampai terpasang",
+      "tone": "brand",
+      "imageSide": "right",
+      "image": "home/bengkel-las.jpg",
+      "imageAlt": "Ilustrasi pengerjaan las di bengkel jurulas.id",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Kirim foto & ukuran",
+          "text": "Chat WhatsApp dengan foto lokasi dan perkiraan ukuran. Punya contoh model yang disukai? Kirim juga."
+        },
+        {
+          "title": "Ukur & penawaran tertulis",
+          "text": "Tim datang mengukur, lalu Anda menerima gambar model dan rincian biaya tertulis."
+        },
+        {
+          "title": "Produksi di bengkel",
+          "text": "Setelah Anda setuju, rangka dikerjakan di bengkel agar hasil las rapi dan pemasangan di rumah lebih singkat."
+        },
+        {
+          "title": "Pasang & serah terima",
+          "text": "Pemasangan di lokasi, dicek bersama Anda, lalu serah terima."
+        }
+      ],
+      "cta": {
+        "label": "Mulai konsultasi",
+        "href": "contact"
+      }
+    },
+    {
+      "type": "table",
+      "eyebrow": "Biaya",
+      "title": "Yang menentukan biaya pekerjaan las",
+      "intro": "Setiap rumah berbeda, jadi harga dihitung dari kondisi nyata di lokasi. Ini faktor utamanya:",
+      "columns": ["Faktor", "Penjelasan"],
+      "rows": [
+        ["Ukuran", "Luas (m²) untuk gerbang, kanopi, dan teralis; panjang (meter lari) untuk pagar dan railing."],
+        ["Jenis bahan", "Besi hollow hitam, hollow galvanis, stainless, atau plat. Ketebalan bahan juga berpengaruh."],
+        ["Model", "Model minimalis lebih sederhana; ornamen, laser cutting, atau sistem sliding menambah pekerjaan."],
+        ["Finishing", "Cat dasar anti karat plus cat akhir, atau bahan yang sudah tahan karat seperti galvanis dan stainless."],
+        ["Lokasi & akses", "Jarak, ketinggian pemasangan, dan akses kendaraan ke lokasi."]
+      ],
+      "note": "Harga pasti diberikan secara tertulis setelah ukur lokasi, sebelum pekerjaan dimulai."
+    },
+    {
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan seputar tangga besi",
+      "items": [
+        {
+          "q": "Pijakan tangga besi bisa pakai bahan apa?",
+          "a": "Pijakan bisa dari plat bordes, kayu, atau bahan lain sesuai selera. Kami bantu pilih yang cocok dengan penggunaannya."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Kirim foto lokasi, kami bantu hitung",
+      "text": "Foto bagian rumah yang mau dikerjakan dan perkiraan ukurannya sudah cukup untuk memulai. Kami bantu pilih model dan bahan yang pas dengan budget.",
+      "button": {
+        "label": "Chat WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "slugVerified": true,
+  "contentStatus": "draft"
+}

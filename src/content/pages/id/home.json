@@ -1,0 +1,193 @@
+{
+  "translationKey": "home",
+  "slug": "",
+  "template": "home",
+  "seo": {
+    "title": "Jasa Las Gerbang, Kanopi & Pagar Jabodetabek | jurulas.id",
+    "description": "jurulas.id: jasa las gerbang, kanopi, pagar, railing, teralis, dan tangga besi untuk rumah di Jabodetabek. Kirim foto lokasi via WhatsApp untuk penawaran."
+  },
+  "hero": {
+    "title": "Jasa Las Gerbang, Kanopi & Pagar untuk Rumah Anda",
+    "body": "Dikerjakan juru las berpengalaman, dari ukur lokasi sampai terpasang. Kirim foto rumah Anda lewat WhatsApp, kami bantu pilih model dan hitung biayanya.",
+    "image": "home/hero-jasa-las.jpg",
+    "imageAlt": "Gerbang dan kanopi rumah hasil pekerjaan las",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      },
+      {
+        "label": "Lihat Layanan",
+        "href": "services",
+        "variant": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        {
+          "icon": "ruler",
+          "title": "Ukur & desain sesuai rumah",
+          "text": "Model dan ukuran disesuaikan dengan kondisi lokasi."
+        },
+        {
+          "icon": "check",
+          "title": "Penawaran tertulis",
+          "text": "Rincian biaya jelas sebelum pekerjaan dimulai."
+        },
+        {
+          "icon": "flame",
+          "title": "Dibuat di bengkel",
+          "text": "Las lebih rapi, pemasangan di rumah lebih singkat."
+        },
+        {
+          "icon": "home",
+          "title": "Rumah, ruko & kantor",
+          "text": "Pekerjaan besar maupun perbaikan kecil."
+        }
+      ]
+    },
+    {
+      "type": "service-cards",
+      "eyebrow": "Layanan",
+      "title": "Pekerjaan las untuk rumah dan ruko",
+      "intro": "Dikerjakan juru las berpengalaman, dari ukur lokasi sampai terpasang.",
+      "items": [
+        {
+          "icon": "gate",
+          "title": "Gerbang & Pintu Pagar",
+          "text": "Gerbang sliding, swing, atau lipat. Model minimalis, laser cutting, hingga klasik.",
+          "href": "service-gate",
+          "links": []
+        },
+        {
+          "icon": "canopy",
+          "title": "Kanopi",
+          "text": "Kanopi carport dan teras dengan rangka besi dan atap polikarbonat, kaca, UPVC, atau membran.",
+          "href": "service-canopy",
+          "links": []
+        },
+        {
+          "icon": "fence",
+          "title": "Pagar & Railing",
+          "text": "Pagar depan, pagar pembatas, serta railing balkon dan teras.",
+          "href": "service-fence",
+          "links": []
+        },
+        {
+          "icon": "grille",
+          "title": "Teralis Jendela",
+          "text": "Teralis jendela dan pintu untuk keamanan rumah tanpa mengorbankan tampilan.",
+          "href": "service-trellis",
+          "links": []
+        },
+        {
+          "icon": "stairs",
+          "title": "Tangga Besi",
+          "text": "Tangga besi lurus, bentuk L, atau putar, lengkap dengan railing tangga.",
+          "href": "service-stairs",
+          "links": []
+        },
+        {
+          "icon": "wrench",
+          "title": "Las Panggilan & Perbaikan",
+          "text": "Perbaikan gerbang macet, engsel lepas, rangka keropos, dan pekerjaan las kecil lainnya.",
+          "href": "service-repair",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "eyebrow": "Cara pesan",
+      "title": "Dari foto sampai terpasang",
+      "tone": "brand",
+      "imageSide": "right",
+      "image": "home/bengkel-las.jpg",
+      "imageAlt": "Ilustrasi pengerjaan las di bengkel jurulas.id",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Kirim foto & ukuran",
+          "text": "Chat WhatsApp dengan foto lokasi dan perkiraan ukuran. Punya contoh model yang disukai? Kirim juga."
+        },
+        {
+          "title": "Ukur & penawaran tertulis",
+          "text": "Tim datang mengukur, lalu Anda menerima gambar model dan rincian biaya tertulis."
+        },
+        {
+          "title": "Produksi di bengkel",
+          "text": "Setelah Anda setuju, rangka dikerjakan di bengkel agar hasil las rapi dan pemasangan di rumah lebih singkat."
+        },
+        {
+          "title": "Pasang & serah terima",
+          "text": "Pemasangan di lokasi, dicek bersama Anda, lalu serah terima."
+        }
+      ],
+      "cta": {
+        "label": "Mulai konsultasi",
+        "href": "contact"
+      }
+    },
+    {
+      "type": "table",
+      "eyebrow": "Biaya",
+      "title": "Yang menentukan biaya pekerjaan las",
+      "intro": "Setiap rumah berbeda, jadi harga dihitung dari kondisi nyata di lokasi. Ini faktor utamanya:",
+      "columns": ["Faktor", "Penjelasan"],
+      "rows": [
+        ["Ukuran", "Luas (m²) untuk gerbang, kanopi, dan teralis; panjang (meter lari) untuk pagar dan railing."],
+        ["Jenis bahan", "Besi hollow hitam, hollow galvanis, stainless, atau plat. Ketebalan bahan juga berpengaruh."],
+        ["Model", "Model minimalis lebih sederhana; ornamen, laser cutting, atau sistem sliding menambah pekerjaan."],
+        ["Finishing", "Cat dasar anti karat plus cat akhir, atau bahan yang sudah tahan karat seperti galvanis dan stainless."],
+        ["Lokasi & akses", "Jarak, ketinggian pemasangan, dan akses kendaraan ke lokasi."]
+      ],
+      "note": "Harga pasti diberikan secara tertulis setelah ukur lokasi, sebelum pekerjaan dimulai."
+    },
+    {
+      "type": "areas",
+      "eyebrow": "Area layanan",
+      "title": "Melayani Jabodetabek",
+      "areas": ["Jakarta", "Bogor", "Depok", "Tangerang", "Tangerang Selatan", "Bekasi"],
+      "note": "Di luar area ini? Tanyakan lewat WhatsApp."
+    },
+    {
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan umum",
+      "items": [
+        {
+          "q": "Apakah bisa dibuatkan sesuai contoh foto?",
+          "a": "Bisa. Kirim foto contoh yang Anda suka, lalu kami sesuaikan dengan ukuran dan bahan yang cocok untuk rumah Anda."
+        },
+        {
+          "q": "Bahan apa yang paling tahan karat?",
+          "a": "Stainless steel dan besi galvanis lebih tahan karat dibanding besi hitam yang hanya dicat. Kami jelaskan kelebihan dan biaya tiap pilihan sebelum Anda memutuskan."
+        },
+        {
+          "q": "Apakah harus ukur ke lokasi dulu?",
+          "a": "Untuk penawaran pasti, ya. Estimasi awal bisa dibantu dari foto dan perkiraan ukuran lewat WhatsApp."
+        },
+        {
+          "q": "Apakah melayani perbaikan kecil?",
+          "a": "Ya, termasuk gerbang macet, engsel lepas, dan rangka yang keropos. Lihat layanan las panggilan & perbaikan."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Kirim foto lokasi, kami bantu hitung",
+      "text": "Foto bagian rumah yang mau dikerjakan dan perkiraan ukurannya sudah cukup untuk memulai. Kami bantu pilih model dan bahan yang pas dengan budget.",
+      "button": {
+        "label": "Chat WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "slugVerified": true,
+  "contentStatus": "draft"
+}

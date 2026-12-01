@@ -1,0 +1,34 @@
+{
+  "translationKey": "contact",
+  "slug": "kontak",
+  "template": "contact",
+  "seo": {
+    "title": "Kontak jurulas.id: Minta Penawaran Jasa Las",
+    "description": "Hubungi jurulas.id untuk penawaran jasa las gerbang, kanopi, pagar, dan teralis. Kirim foto lokasi lewat WhatsApp atau isi formulir kontak."
+  },
+  "hero": {
+    "title": "Minta Penawaran",
+    "body": "Ceritakan pekerjaan yang Anda butuhkan. Lampirkan foto lokasi lewat WhatsApp agar estimasi lebih tepat.",
+    "image": "home/hero-jasa-las.jpg",
+    "imageAlt": "Gerbang dan kanopi rumah",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "contact",
+      "infoTitle": "Informasi Kontak",
+      "socialTitle": "Media Sosial",
+      "socialText": "Akun media sosial jurulas.id segera hadir.",
+      "formTitle": "Formulir Penawaran",
+      "formText": "Isi data singkat di bawah ini. Pesan Anda akan terbuka di WhatsApp."
+    }
+  ],
+  "slugVerified": true,
+  "contentStatus": "draft"
+}

@@ -1,0 +1,58 @@
+{
+  "translationKey": "about",
+  "slug": "tentang-jurulas",
+  "template": "about",
+  "seo": {
+    "title": "Tentang jurulas.id: Jasa Las Rumah dari Grup Inland",
+    "description": "jurulas.id adalah layanan jasa las untuk rumah dari grup Inland: gerbang, kanopi, pagar, teralis, dan tangga besi di Jabodetabek."
+  },
+  "hero": {
+    "title": "Tentang jurulas.id",
+    "body": "jurulas.id adalah layanan jasa las untuk rumah dari grup Inland. Kami fokus pada pekerjaan yang paling sering dibutuhkan pemilik rumah: gerbang, kanopi, pagar, teralis, dan tangga besi.",
+    "image": "about/tim-jurulas.jpg",
+    "imageAlt": "Tim juru las jurulas.id",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "value-cards",
+      "eyebrow": "Cara kami bekerja",
+      "title": "Yang kami pegang di setiap pekerjaan",
+      "items": [
+        {
+          "title": "Jelas sejak awal",
+          "text": "Model, bahan, dan biaya disepakati secara tertulis sebelum pekerjaan dimulai.",
+          "bullets": []
+        },
+        {
+          "title": "Rapi dan kokoh",
+          "text": "Rangka dikerjakan di bengkel agar hasil las rapi, lalu dipasang dan dicek bersama Anda.",
+          "bullets": []
+        },
+        {
+          "title": "Satu grup dengan Inland",
+          "text": "Butuh renovasi atau pembangunan yang lebih besar? Tim Inland siap membantu.",
+          "bullets": []
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Kirim foto lokasi, kami bantu hitung",
+      "text": "Foto bagian rumah yang mau dikerjakan dan perkiraan ukurannya sudah cukup untuk memulai. Kami bantu pilih model dan bahan yang pas dengan budget.",
+      "button": {
+        "label": "Chat WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "slugVerified": true,
+  "contentStatus": "draft"
+}
