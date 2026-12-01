@@ -56,24 +56,6 @@ export default defineConfig({
         ],
       },
     },
-    {
-      // Roboto lebar 75% (Condensed) ExtraBold untuk judul — sama dengan huruf logo jurulas.id.
-      name: 'Roboto Condensed',
-      cssVariable: '--font-roboto-condensed',
-      provider: fontProviders.local(),
-      fallbacks: ['Arial Narrow', 'system-ui', 'sans-serif'],
-      optimizedFallbacks: true,
-      display: 'swap',
-      options: {
-        variants: [
-          {
-            src: ['./src/assets/fonts/roboto-condensed-extrabold-latin.woff'],
-            weight: '600 900',
-            style: 'normal',
-          },
-        ],
-      },
-    },
   ],
   // Preact hanya dipakai dashboard /admin (client:only); halaman publik tetap tanpa JS.
   integrations: [preact()],

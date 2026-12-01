@@ -83,6 +83,12 @@
   body {
     @apply bg-surface font-sans text-ink antialiased;
   }
+  /* Judul memakai Roboto Condensed (huruf logo). */
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
   img,
   svg,
   video {
