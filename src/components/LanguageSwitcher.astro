@@ -8,11 +8,13 @@ interface Props {
   alternates: { locale: Locale; path: string }[];
 }
 const { locale, alternates } = Astro.props;
-// Jika halaman belum punya terjemahan, arahkan ke beranda bahasa tersebut.
-const links = locales.map((l) => ({
-  locale: l,
-  href: alternates.find((a) => a.locale === l)?.path ?? localePath(l, ''),
-}));
+// Hanya tampilkan bahasa yang punya versi halaman ini (situs jurulas.id saat ini baru Bahasa Indonesia).
+const links = locales
+  .filter((l) => l === locale || alternates.some((a) => a.locale === l))
+  .map((l) => ({
+    locale: l,
+    href: alternates.find((a) => a.locale === l)?.path ?? localePath(l, ''),
+  }));
 ---
 
 <nav aria-label={t(locale, 'lang.switch')} class="flex items-center rounded-full border border-line p-0.5 text-xs font-semibold">
