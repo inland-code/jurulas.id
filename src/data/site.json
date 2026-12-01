@@ -1,0 +1,43 @@
+{
+  "name": "jurulas.id",
+  "legalName": "jurulas.id (grup Inland)",
+  "url": "https://jurulas.id",
+  "tagline": {
+    "id": "Jasa Las Gerbang, Kanopi & Pagar",
+    "en": "Gate, Canopy & Fence Welding Services"
+  },
+  "email": "info@jurulas.id",
+  "phoneDisplay": "+62 856 770 0883",
+  "phoneE164": "+628567700883",
+  "whatsapp": "628567700883",
+  "whatsappMessage": {
+    "id": "Halo jurulas.id, saya mau tanya jasa las",
+    "en": "Hello jurulas.id, I have a question about welding services"
+  },
+  "address": {
+    "street": "Jl. Kelor II No 31, Pd. Cabe Ilir",
+    "locality": "Pamulang",
+    "region": "Tangerang Selatan, Banten",
+    "postalCode": "15418",
+    "country": "ID"
+  },
+  "areaServed": ["Jakarta", "Bogor", "Depok", "Tangerang", "Tangerang Selatan", "Bekasi"],
+  "openingHours": [
+    {
+      "days": ["Mo", "Tu", "We", "Th", "Fr"],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    {
+      "days": ["Sa"],
+      "opens": "08:00",
+      "closes": "13:00"
+    }
+  ],
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "youtube": "",
+    "tiktok": ""
+  }
+}

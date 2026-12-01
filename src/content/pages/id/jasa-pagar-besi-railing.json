@@ -1,0 +1,130 @@
+{
+  "translationKey": "service-fence",
+  "slug": "jasa-pagar-besi-railing",
+  "template": "service",
+  "seo": {
+    "title": "Jasa Pagar Besi & Railing Balkon | jurulas.id",
+    "description": "Jasa pembuatan pagar besi rumah, pagar pembatas, serta railing balkon dan teras dari hollow, galvanis, atau stainless. Penawaran tertulis setelah ukur."
+  },
+  "hero": {
+    "title": "Jasa Pagar Besi & Railing",
+    "body": "Pagar dan railing menjaga keamanan sekaligus memperindah rumah. Kami buatkan sesuai panjang dan model yang Anda inginkan, dengan bahan yang tahan cuaca.",
+    "image": "layanan/pagar-railing.jpg",
+    "imageAlt": "Pagar & Railing hasil pekerjaan las",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      },
+      {
+        "label": "Semua layanan",
+        "href": "services",
+        "variant": "outline"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "service-cards",
+      "eyebrow": "Pilihan",
+      "title": "Pilihan pagar & railing",
+      "items": [
+        {
+          "title": "Pagar depan rumah",
+          "text": "Pagar minimalis atau bermotif, dapat dipadukan dengan gerbang.",
+          "links": []
+        },
+        {
+          "title": "Pagar pembatas",
+          "text": "Pembatas samping atau belakang dengan model sederhana dan kokoh.",
+          "links": []
+        },
+        {
+          "title": "Railing balkon",
+          "text": "Pengaman balkon dari hollow, stainless, atau kombinasi kaca.",
+          "links": []
+        },
+        {
+          "title": "Railing teras & tangga",
+          "text": "Pegangan yang aman dan nyaman digenggam.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "eyebrow": "Cara pesan",
+      "title": "Dari foto sampai terpasang",
+      "tone": "brand",
+      "imageSide": "right",
+      "image": "home/bengkel-las.jpg",
+      "imageAlt": "Ilustrasi pengerjaan las di bengkel jurulas.id",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Kirim foto & ukuran",
+          "text": "Chat WhatsApp dengan foto lokasi dan perkiraan ukuran. Punya contoh model yang disukai? Kirim juga."
+        },
+        {
+          "title": "Ukur & penawaran tertulis",
+          "text": "Tim datang mengukur, lalu Anda menerima gambar model dan rincian biaya tertulis."
+        },
+        {
+          "title": "Produksi di bengkel",
+          "text": "Setelah Anda setuju, rangka dikerjakan di bengkel agar hasil las rapi dan pemasangan di rumah lebih singkat."
+        },
+        {
+          "title": "Pasang & serah terima",
+          "text": "Pemasangan di lokasi, dicek bersama Anda, lalu serah terima."
+        }
+      ],
+      "cta": {
+        "label": "Mulai konsultasi",
+        "href": "contact"
+      }
+    },
+    {
+      "type": "table",
+      "eyebrow": "Biaya",
+      "title": "Yang menentukan biaya pekerjaan las",
+      "intro": "Setiap rumah berbeda, jadi harga dihitung dari kondisi nyata di lokasi. Ini faktor utamanya:",
+      "columns": ["Faktor", "Penjelasan"],
+      "rows": [
+        ["Ukuran", "Luas (m²) untuk gerbang, kanopi, dan teralis; panjang (meter lari) untuk pagar dan railing."],
+        ["Jenis bahan", "Besi hollow hitam, hollow galvanis, stainless, atau plat. Ketebalan bahan juga berpengaruh."],
+        ["Model", "Model minimalis lebih sederhana; ornamen, laser cutting, atau sistem sliding menambah pekerjaan."],
+        ["Finishing", "Cat dasar anti karat plus cat akhir, atau bahan yang sudah tahan karat seperti galvanis dan stainless."],
+        ["Lokasi & akses", "Jarak, ketinggian pemasangan, dan akses kendaraan ke lokasi."]
+      ],
+      "note": "Harga pasti diberikan secara tertulis setelah ukur lokasi, sebelum pekerjaan dimulai."
+    },
+    {
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan seputar pagar & railing",
+      "items": [
+        {
+          "q": "Bagaimana cara menghitung biaya pagar?",
+          "a": "Pagar dan railing umumnya dihitung per meter lari, lalu disesuaikan dengan tinggi, bahan, dan model."
+        },
+        {
+          "q": "Bahan railing apa yang paling awet?",
+          "a": "Stainless steel paling tahan karat, sedangkan besi galvanis menjadi pilihan tahan karat yang lebih hemat."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Kirim foto lokasi, kami bantu hitung",
+      "text": "Foto bagian rumah yang mau dikerjakan dan perkiraan ukurannya sudah cukup untuk memulai. Kami bantu pilih model dan bahan yang pas dengan budget.",
+      "button": {
+        "label": "Chat WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "slugVerified": true,
+  "contentStatus": "draft"
+}

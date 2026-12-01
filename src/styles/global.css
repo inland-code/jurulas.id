@@ -1,0 +1,170 @@
+@import 'tailwindcss';
+
+/* Mode gelap: aktif bila <html> punya class .dark (diatur skrip tema di BaseLayout). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Palet brand jurulas.id (lihat panduan logo):
+ *   Nyala  #F5A400  (brand-500)  — kaca kedok las / nyala busur las, untuk aksen & tombol utama
+ *   Baja   #1B242C  (espresso-900) — warna utama: teks, header gelap, footer
+ * Nama token "espresso" dipertahankan dari fondasi Inland supaya komponen tidak perlu diubah;
+ * nilainya sekarang abu baja.
+ */
+@theme {
+  --font-sans: var(--font-roboto), system-ui, 'Segoe UI', Arial, sans-serif;
+  --font-display: var(--font-roboto-condensed), 'Arial Narrow', var(--font-roboto), system-ui, sans-serif;
+
+  --color-brand-50: #fff8e6;
+  --color-brand-100: #ffedbf;
+  --color-brand-200: #ffdb80;
+  --color-brand-300: #ffc840;
+  --color-brand-400: #ffb51a;
+  --color-brand-500: #f5a400;
+  --color-brand-600: #d18b00;
+  --color-brand-700: #a86f00;
+  --color-brand-800: #805400;
+  --color-brand-900: #5c3d00;
+  --color-brand-950: #332200;
+
+  --color-espresso-50: #f3f5f7;
+  --color-espresso-100: #e3e7eb;
+  --color-espresso-300: #a7b1ba;
+  --color-espresso-500: #5a6570;
+  --color-espresso-700: #2e3a45;
+  --color-espresso-900: #1b242c;
+  --color-espresso-950: #141b21;
+
+  /* Token semantik — berubah nilai di mode gelap (lihat .dark di bawah). */
+  --color-ink: #1f272e;
+  --color-muted: #55606b;
+  --color-heading: #1b242c;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f4f6f8;
+  --color-card: #ffffff;
+  --color-line: rgb(27 36 44 / 0.1);
+  --color-accent: #8f5b00;
+  --color-accent-strong: #6b4400;
+  --color-sand: #eef0f2;
+
+  --radius-card: 1rem;
+  --shadow-card: 0 1px 2px rgb(27 36 44 / 0.06), 0 14px 34px -14px rgb(27 36 44 / 0.35);
+
+  --container-site: 76rem;
+}
+
+/*
+ * Mode gelap: hanya token permukaan/teks yang berubah. Section baja, tombol kuning, dan foto
+ * tetap sama sehingga identitas brand terjaga.
+ */
+.dark {
+  color-scheme: dark;
+  --color-ink: #e6eaee;
+  --color-muted: #a7b1ba;
+  --color-heading: #f5f7f9;
+  --color-surface: #0f1418;
+  --color-surface-alt: #151c22;
+  --color-card: #1b242c;
+  --color-line: rgb(255 255 255 / 0.1);
+  --color-accent: #ffb51a;
+  --color-accent-strong: #ffc840;
+  --color-sand: #1f2830;
+  --color-brand-50: #2a2410;
+  --color-brand-100: #3a3014;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.4), 0 14px 34px -14px rgb(0 0 0 / 0.7);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-surface font-sans text-ink antialiased;
+  }
+  /* Judul memakai Roboto Condensed (huruf logo). */
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+  img,
+  svg,
+  video {
+    max-width: 100%;
+  }
+  img {
+    height: auto;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-500;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+/* Latar baja bergradien halus (section "brand", banner, CTA). Teks putih di atasnya. */
+@utility bg-brand-gradient {
+  background-image: linear-gradient(160deg, #2e3a45 0%, var(--color-espresso-900) 60%, var(--color-espresso-950) 100%);
+}
+/* Teks bergradien untuk angka statistik. */
+@utility text-brand-gradient {
+  background-image: linear-gradient(180deg, var(--color-brand-300) 0%, var(--color-brand-600) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility container-site {
+  margin-inline: auto;
+  width: 100%;
+  max-width: var(--container-site);
+  padding-inline: 1rem;
+  @media (width >= 40rem) {
+    padding-inline: 1.5rem;
+  }
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  transition:
+    background-color 150ms,
+    color 150ms,
+    transform 150ms;
+}
+@utility btn-light {
+  @apply btn bg-brand-500 text-espresso-900 shadow-sm hover:bg-brand-400;
+}
+@utility btn-dark {
+  @apply btn bg-espresso-900 text-white shadow-sm hover:bg-espresso-700;
+}
+@utility btn-outline {
+  @apply btn border border-white/70 text-white hover:bg-white/10;
+}
+
+/* Penanda visual link keluar di isi artikel (↗), tidak dibacakan pembaca layar. */
+@layer components {
+  article a[rel~='external']::after {
+    content: '\2197' / '';
+    margin-left: 0.15em;
+    font-size: 0.8em;
+  }
+}

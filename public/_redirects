@@ -1,0 +1,7 @@
+# Alias umum -> halaman resmi (301 permanen).
+/feed/              /feed.xml          301
+/feed               /feed.xml          301
+/sitemap.xml        /sitemap_index.xml 301
+/layanan-kami/      /layanan/          301
+/kanopi/            /jasa-kanopi/      301
+/gerbang/           /jasa-las-gerbang/ 301

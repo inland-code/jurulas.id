@@ -1,0 +1,23 @@
+---
+import { Image } from 'astro:assets';
+import logo from '@/assets/brand/logo-jurulas.png';
+
+/** Logo resmi jurulas.id (kedok las + tulisan, PNG transparan). Dioptimasi ke WebP 1x/2x/3x saat build. */
+interface Props {
+  class?: string;
+  /** Tinggi tampilan dalam px (dipakai untuk menghitung srcset densitas). */
+  height?: number;
+  priority?: boolean;
+}
+const { class: className = '', height = 40, priority = false } = Astro.props;
+---
+
+<Image
+  src={logo}
+  alt="jurulas.id — Jasa Las Gerbang, Kanopi & Pagar"
+  height={height}
+  densities={[1, 2, 3]}
+  class={className}
+  loading={priority ? 'eager' : 'lazy'}
+  fetchpriority={priority ? 'high' : 'auto'}
+/>

@@ -1,0 +1,101 @@
+{
+  "translationKey": "services",
+  "slug": "layanan",
+  "template": "services",
+  "seo": {
+    "title": "Layanan Jasa Las Rumah: Gerbang, Kanopi, Pagar | jurulas.id",
+    "description": "Daftar layanan jurulas.id: gerbang dan pintu pagar, kanopi, pagar dan railing, teralis jendela, tangga besi, serta las panggilan dan perbaikan di Jabodetabek."
+  },
+  "hero": {
+    "title": "Layanan jurulas.id",
+    "body": "Semua pekerjaan las untuk rumah dalam satu tempat: dari gerbang dan kanopi baru sampai perbaikan kecil. Pilih layanan untuk melihat pilihan model dan bahannya.",
+    "image": "layanan/gerbang.jpg",
+    "imageAlt": "Gerbang besi rumah",
+    "ctas": [
+      {
+        "label": "Minta Penawaran via WhatsApp",
+        "href": "#whatsapp",
+        "variant": "light"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "service-cards",
+      "eyebrow": "Layanan",
+      "title": "Pekerjaan las untuk rumah dan ruko",
+      "intro": "Dikerjakan juru las berpengalaman, dari ukur lokasi sampai terpasang.",
+      "items": [
+        {
+          "icon": "gate",
+          "title": "Gerbang & Pintu Pagar",
+          "text": "Gerbang sliding, swing, atau lipat. Model minimalis, laser cutting, hingga klasik.",
+          "href": "service-gate",
+          "links": []
+        },
+        {
+          "icon": "canopy",
+          "title": "Kanopi",
+          "text": "Kanopi carport dan teras dengan rangka besi dan atap polikarbonat, kaca, UPVC, atau membran.",
+          "href": "service-canopy",
+          "links": []
+        },
+        {
+          "icon": "fence",
+          "title": "Pagar & Railing",
+          "text": "Pagar depan, pagar pembatas, serta railing balkon dan teras.",
+          "href": "service-fence",
+          "links": []
+        },
+        {
+          "icon": "grille",
+          "title": "Teralis Jendela",
+          "text": "Teralis jendela dan pintu untuk keamanan rumah tanpa mengorbankan tampilan.",
+          "href": "service-trellis",
+          "links": []
+        },
+        {
+          "icon": "stairs",
+          "title": "Tangga Besi",
+          "text": "Tangga besi lurus, bentuk L, atau putar, lengkap dengan railing tangga.",
+          "href": "service-stairs",
+          "links": []
+        },
+        {
+          "icon": "wrench",
+          "title": "Las Panggilan & Perbaikan",
+          "text": "Perbaikan gerbang macet, engsel lepas, rangka keropos, dan pekerjaan las kecil lainnya.",
+          "href": "service-repair",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Biaya",
+      "title": "Yang menentukan biaya pekerjaan las",
+      "intro": "Setiap rumah berbeda, jadi harga dihitung dari kondisi nyata di lokasi. Ini faktor utamanya:",
+      "columns": ["Faktor", "Penjelasan"],
+      "rows": [
+        ["Ukuran", "Luas (m²) untuk gerbang, kanopi, dan teralis; panjang (meter lari) untuk pagar dan railing."],
+        ["Jenis bahan", "Besi hollow hitam, hollow galvanis, stainless, atau plat. Ketebalan bahan juga berpengaruh."],
+        ["Model", "Model minimalis lebih sederhana; ornamen, laser cutting, atau sistem sliding menambah pekerjaan."],
+        ["Finishing", "Cat dasar anti karat plus cat akhir, atau bahan yang sudah tahan karat seperti galvanis dan stainless."],
+        ["Lokasi & akses", "Jarak, ketinggian pemasangan, dan akses kendaraan ke lokasi."]
+      ],
+      "note": "Harga pasti diberikan secara tertulis setelah ukur lokasi, sebelum pekerjaan dimulai."
+    },
+    {
+      "type": "cta",
+      "title": "Kirim foto lokasi, kami bantu hitung",
+      "text": "Foto bagian rumah yang mau dikerjakan dan perkiraan ukurannya sudah cukup untuk memulai. Kami bantu pilih model dan bahan yang pas dengan budget.",
+      "button": {
+        "label": "Chat WhatsApp",
+        "href": "#whatsapp"
+      },
+      "tone": "brand"
+    }
+  ],
+  "slugVerified": true,
+  "contentStatus": "draft"
+}
