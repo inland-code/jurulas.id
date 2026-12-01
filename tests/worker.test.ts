@@ -33,7 +33,7 @@ describe('POST /api/contact', () => {
   });
 
   it('menolak kiriman tanpa nama/pesan', async () => {
-    const res = await call(post({ name: '', message: '', page: '/kontak-inland/' }));
+    const res = await call(post({ name: '', message: '', page: '/kontak/' }));
     expect(res.headers.get('location')).toBe('/kontak/?error=required#form');
   });
 
